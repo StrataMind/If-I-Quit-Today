@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If I Quit Today - Time Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⏳ If I Quit Today</h1>
+        <p class="subtitle">Calculate what you'll save by making a change today</p>
+
+        <div class="calculator">
+            <div class="form-group">
+                <label for="habit">Choose a habit to quit:</label>
+                <select id="habit">
+                    <option value="smoking">Stop Smoking</option>
+                    <option value="junkfood">Stop Junk Food</option>
+                    <option value="gym">Start Gym Today</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="frequency">How often per day?</label>
+                <input type="number" id="frequency" value="1" min="1">
+            </div>
+
+            <div class="form-group">
+                <label for="cost">Cost per time ($):</label>
+                <input type="number" id="cost" value="10" min="0" step="0.01">
+            </div>
+
+            <div class="form-group">
+                <label for="timeSpent">Time spent per session (minutes):</label>
+                <input type="number" id="timeSpent" value="15" min="1">
+            </div>
+
+            <button onclick="calculate()">Calculate</button>
+        </div>
+
+        <div id="results" class="results hidden">
+            <h2>Your Results in 1 Year</h2>
+            
+            <div class="result-card">
+                <div class="result-icon">💰</div>
+                <div class="result-content">
+                    <h3>Money Saved</h3>
+                    <p class="result-value" id="moneySaved">$0</p>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <div class="result-icon">⏰</div>
+                <div class="result-content">
+                    <h3>Time Saved</h3>
+                    <p class="result-value" id="timeSaved">0 hours</p>
+                </div>
+            </div>
+
+            <div class="result-card">
+                <div class="result-icon">🎯</div>
+                <div class="result-content">
+                    <h3>Health Milestone</h3>
+                    <p class="result-value" id="healthMilestone">-</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
